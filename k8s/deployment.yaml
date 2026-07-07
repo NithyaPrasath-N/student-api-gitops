@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: student-api
-        image: imnithii/student-api:22
+        image: imnithii/student-api:24
         imagePullPolicy: Always
         ports:
         - containerPort: 5000
